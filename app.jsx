@@ -12,14 +12,14 @@ import "./styles.css";
 
 const pages = [
   { id: "home", label: "Home", path: "" },
-  { id: "ankieta", label: "Ankieta", path: "Ankieta/" },
+  { id: "quiz", label: "Quiz", path: "Quiz/" },
   { id: "event", label: "Wydarzenie", path: "Event/" },
   { id: "kontakt", label: "Kontakt", path: "Kontakt/" },
 ];
 
 function getCurrentPage() {
   const path = window.location.pathname.toLowerCase();
-  if (/\/ankieta(?:\/|$)/.test(path)) return "ankieta";
+  if (/\/quiz(?:\/|$)/.test(path)) return "quiz";
   if (/\/event(?:\/|$)/.test(path)) return "event";
   if (/\/kontakt(?:\/|$)/.test(path)) return "kontakt";
   return "home";
@@ -64,7 +64,7 @@ function App() {
       <PageHeader currentPage={currentPage} />
       <main id="main-content" class={`${currentPage}-page`}>
         {currentPage === "home" && <HomePage />}
-        {currentPage === "ankieta" && <SportQuiz />}
+        {currentPage === "quiz" && <SportQuiz />}
         {currentPage === "event" && <EventPage />}
         {currentPage === "kontakt" && <ContactPage />}
       </main>

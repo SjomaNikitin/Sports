@@ -18,7 +18,7 @@ export default function HomePage() {
         <div class="hero-composition" data-tilt>
           <div class="hero-copy">
             <h1 id="home-title">ZNAJDŹ<br />SWÓJ<br /><span class="hero-last-word">RUCH<span class="orange-dot">.</span></span></h1>
-            <div class="hero-intro"><p>Mniej rutyny.<br />Więcej nowych możliwości.</p><a {...buttonGlow} class="button button-primary" href="./Ankieta/">Znajdź swój sport <span aria-hidden="true"><Icon name="arrow-up-right" /></span></a></div>
+            <div class="hero-intro"><p>Spróbuj coś nowego</p><a {...buttonGlow} class="button button-primary" href="./Quiz/">Znajdź swój sport <span aria-hidden="true"><Icon name="arrow-up-right" /></span></a></div>
           </div>
           <div class="hero-visual" aria-hidden="true">
             <span class="hero-outline-word">PLAY</span>
@@ -26,6 +26,11 @@ export default function HomePage() {
             <div class="hero-orange-overlay" />
           </div>
         </div>
+      </section>
+
+      <section class="home-event page-width" data-reveal>
+        <a href="./Event/" class="home-event-image" aria-label="Poznaj wydarzenie Sportnisz"><img src={eventImage} alt="Gra w SpikeBall" loading="lazy" /><span class="round-arrow" aria-hidden="true"><Icon name="arrow-up-right" /></span></a>
+        <div class="home-event-copy"><h2>Event<br /><span class="muted-text">Sportowy</span></h2><p>Dowiedz się więcej</p><a {...buttonGlow} class="button button-primary home-event-cta" href="./Event/">Poznaj wydarzenie <span aria-hidden="true"><Icon name="arrow-up-right" /></span></a><span class="home-photo-credit">Zdjęcie: <a href="https://commons.wikimedia.org/wiki/File:Spikeball_game.jpg">Esmé James</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></div>
       </section>
 
       <section class="home-manifesto page-width" data-reveal>
@@ -42,12 +47,7 @@ export default function HomePage() {
       </section>
 
       <section class="quiz-invitation" data-reveal>
-        <div class="page-width quiz-invitation-inner"><h2>Nie wiesz od<br />czego zacząć<span>?</span></h2><a {...buttonGlow} class="button button-dark" href="./Ankieta/">Sprawdź w ankiecie <span aria-hidden="true"><Icon name="arrow-up-right" /></span></a></div>
-      </section>
-
-      <section class="home-event page-width" data-reveal>
-        <a href="./Event/" class="home-event-image" aria-label="Poznaj wydarzenie Sportnisz"><img src={eventImage} alt="Gra w SpikeBall" loading="lazy" /><span class="round-arrow" aria-hidden="true"><Icon name="arrow-up-right" /></span></a>
-        <div class="home-event-copy"><h2>Offline.<br />Na żywo.<br /><span class="muted-text">Razem.</span></h2><p>Cztery sporty. Jedno wydarzenie.</p><a class="text-link" href="./Event/">Poznaj wydarzenie <span aria-hidden="true"><Icon name="arrow-up-right" /></span></a><span class="home-photo-credit">Zdjęcie: <a href="https://commons.wikimedia.org/wiki/File:Spikeball_game.jpg">Esmé James</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></div>
+        <div class="page-width quiz-invitation-inner"><h2>Nie wiesz od<br />czego zacząć<span>?</span></h2><a {...buttonGlow} class="button button-dark" href="./Quiz/">Sprawdź w quizie <span aria-hidden="true"><Icon name="arrow-up-right" /></span></a></div>
       </section>
     </>
   );

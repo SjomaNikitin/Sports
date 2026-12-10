@@ -28,9 +28,9 @@ export default function SportQuiz() {
   return (
     <section class="sport-quiz page-width" aria-labelledby="quiz-title">
       <header class="quiz-intro" data-reveal>
-        <span class="eyebrow">01 / ANKIETA</span>
-        <h1 id="quiz-title" class="page-title">TWÓJ SPORT.<br />TWOJE ZASADY<span class="orange-dot">.</span></h1>
-        <p>Cztery krótkie pytania.<br />Sprawdź, co pasuje do Ciebie.</p>
+        <span class="eyebrow">01 / QUIZ</span>
+          <h1 id="quiz-title" class="page-title">SPORT IDEALNY<br />DLA <span class={"orange-dot"}> CIEBIE</span><span class="orange-dot">.</span></h1>
+        <p>Odpowiedz na pytania.<br />Znajdź swój sport.</p>
       </header>
 
       <div class="quiz-layout">
@@ -41,7 +41,6 @@ export default function SportQuiz() {
           <label for="quiz-progress">Twoje odpowiedzi: {answeredCount} z {quizQuestions.length}</label>
           <progress id="quiz-progress" max={quizQuestions.length} value={answeredCount} />
         </div>
-        <p>Bez złych odpowiedzi.<br />Po prostu po Twojemu.</p>
         <span class="quiz-sidebar-arrow" aria-hidden="true"><Icon name="arrow-down-right" /></span>
       </aside>
 

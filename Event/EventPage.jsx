@@ -63,19 +63,20 @@ const eventSports = [
 
 const eventCards = [
   {
-    title: "Cztery sporty.\nJeden dobry dzień.",
+    title: "Przeżyj jeden\nwspaniały dzień",
     label: "O wydarzeniu",
     description: "Ultimate Frisbee, Kubb, Beach Paddle i SpikeBall. Spróbuj każdego i znajdź swój ruch.",
     sport: eventSports[0],
   },
   {
-    title: "Gramy razem.\nBez spiny.",
+    title: "Zagrajmy razem",
     label: "Wspólnie i aktywnie",
     description: "Przyjdź sam lub z ekipą. Zasady poznasz na miejscu, a resztę zrobi wspólna energia.",
     sport: eventSports[1],
   },
   {
-    title: "Wpadnij.\nSpróbuj. Zostań.",
+    title: "Zagraj z nami",
+    showEventDetails: true,
     label: "Miejsce dla Ciebie",
     description: "Nie potrzebujesz doświadczenia ani własnego sprzętu. Wystarczą wygodne buty i chęć do gry.",
     sport: eventSports[2],
@@ -121,7 +122,7 @@ function EventSports() {
         <header class="event-section-heading" data-reveal>
           <div>
             <p class="eyebrow">WYBIERZ SWÓJ RUCH</p>
-            <h2 id="event-sports-title">Cztery sporty.<br /><span>Zero nudy.</span></h2>
+            <h2 id="event-sports-title">Sporty na każdą okazję<span></span></h2>
           </div>
           <p class="event-section-note">Przełącz sport. <br />Zobacz, w co gramy.</p>
         </header>

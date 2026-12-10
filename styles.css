@@ -87,6 +87,7 @@ h1, h2 { letter-spacing: -0.065em; line-height: 1; }
 .hero-intro { display: flex; flex-wrap: wrap; align-items: center; gap: 40px; margin-top: clamp(28px, 4vw, 58px); }
 .hero-intro p { margin: 0; font-size: 0.8rem; line-height: 1.7; }
 .hero-intro a { pointer-events: auto; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .hero-visual { position: absolute; inset: 0 0 0 35%; overflow: hidden; }
 .hero-athlete { position: absolute; height: 98%; width: auto; max-width: none; bottom: 0; left: 51%; transform: translateX(-50%) translate(var(--pointer-shift-x, 0px), var(--pointer-shift-y, 0px)); transition: transform 500ms cubic-bezier(0.2, 0.65, 0.25, 1); z-index: 1; }
 .hero-outline-word { position: absolute; top: 4%; left: 10%; color: transparent; -webkit-text-stroke: 1px var(--line-color); font-weight: 700; font-size: clamp(7rem, 16vw, 17rem); letter-spacing: -0.08em; line-height: 1; }

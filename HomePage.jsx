@@ -18,7 +18,7 @@ export default function HomePage() {
         <div class="hero-composition" data-tilt>
           <div class="hero-copy">
             <h1 id="home-title">ZNAJDŹ<br />SWÓJ<br /><span class="hero-last-word">RUCH<span class="orange-dot">.</span></span></h1>
-            <div class="hero-intro"><p>Spróbuj coś nowego</p><a {...buttonGlow} class="button button-primary" href="./Quiz/">Znajdź swój sport <span aria-hidden="true"><Icon name="arrow-up-right" /></span></a></div>
+            <div class="hero-intro"><div class="hero-actions"><a {...buttonGlow} class="button button-primary" href="./Quiz/">Znajdź swój sport <span aria-hidden="true"><Icon name="arrow-up-right" /></span></a><a {...buttonGlow} class="button button-dark" href="https://docs.google.com/forms/d/e/1FAIpQLSek3jrWwokrVQnmCw2zdqMxaCUphdXh5SBs5Bqfwz43N9NAGQ/viewform?usp=dialog">Zgłoś się do udziału <span aria-hidden="true"><Icon name="arrow-up-right" /></span></a></div></div>
           </div>
           <div class="hero-visual" aria-hidden="true">
             <span class="hero-outline-word">PLAY</span>

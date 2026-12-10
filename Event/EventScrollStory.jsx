@@ -43,7 +43,7 @@ export default function EventScrollStory({ cards }) {
                   <dl class="event-info-list">
                     <div><dt>Data</dt><dd>16 stycznia 2027</dd></div>
                     <div><dt>Godzina</dt><dd>13:00–16:00</dd></div>
-                    <div class="event-info-address"><dt>Adres</dt><dd>OSIR Mokotów - Niegocińska 2A, 02-698 Warszawa<br />Warszawa</dd></div>
+                    <div class="event-info-address"><dt>Adres</dt><dd>OSIR Mokotów - Niegocińska 2A, 02-698 Warszawa</dd></div>
                     <div><dt>Co zabrać?</dt><dd>Wygodne buty, strój sportowy i wodę</dd></div>
                     <div><dt>Sporty</dt><dd>Frisbee, Kubb, Beach Paddle, SpikeBall/Round Net</dd></div>
                   </dl>
